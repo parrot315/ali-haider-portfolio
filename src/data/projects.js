@@ -12,8 +12,9 @@ export const projects = [
       { label: 'Alert Noise', value: '−60%' },
       { label: 'Response', value: 'Automated' },
     ],
-    links: { github: 'https://github.com/ali-haider/wazuh-n8n-soc', demo: null },
+    links: { github: null, demo: null },
   },
+
   {
     id: 'aws-compliance-auditor',
     title: 'AWS Security & Compliance Auditor',
@@ -25,8 +26,9 @@ export const projects = [
       { label: 'Checks', value: '41' },
       { label: 'Output', value: 'HTML / JSON' },
     ],
-    links: { github: 'https://github.com/ali-haider/aws-compliance-auditor', demo: null },
+    links: { github: null, demo: null },
   },
+
   {
     id: 'malicious-ip-detector',
     title: 'Automated Malicious IP Detection',
@@ -38,8 +40,12 @@ export const projects = [
       { label: 'Sources', value: '2 threat APIs' },
       { label: 'Flow', value: 'Fully automated' },
     ],
-    links: { github: 'https://github.com/ali-haider/malicious-ip-detector', demo: null },
+    links: {
+      github: 'https://github.com/parrot315/Automated-Malicious-IP-Detection-n8n-',
+      demo: null,
+    },
   },
+
   {
     id: 'elk-security-monitoring',
     title: 'ELK Security Monitoring',
@@ -51,8 +57,9 @@ export const projects = [
       { label: 'Focus', value: 'Log analysis' },
       { label: 'Type', value: 'Dashboarding' },
     ],
-    links: { github: 'https://github.com/ali-haider/elk-security-monitoring', demo: null },
+    links: { github: null, demo: null },
   },
+
   {
     id: 'digital-forensics-case',
     title: 'Digital Forensics Case Investigation',
@@ -64,8 +71,9 @@ export const projects = [
       { label: 'Format', value: 'Case study' },
       { label: 'Scope', value: 'Full workflow' },
     ],
-    links: { github: 'https://github.com/ali-haider/digital-forensics-case', demo: null },
+    links: { github: null, demo: null },
   },
+
   {
     id: 'fibonacci-lsb-steganography',
     title: 'Fibonacci LSB Steganography Tool',
@@ -77,8 +85,12 @@ export const projects = [
       { label: 'Language', value: 'C++' },
       { label: 'Category', value: 'Data hiding' },
     ],
-    links: { github: 'https://github.com/ali-haider/fibonacci-lsb-steganography', demo: null },
+    links: {
+      github: 'https://github.com/parrot315/fibonacci-lsb-steganography',
+      demo: null,
+    },
   },
+
   {
     id: 'cpp-keylogger-research',
     title: 'C++ System-Level Keylogger',
@@ -90,6 +102,25 @@ export const projects = [
       { label: 'Purpose', value: 'Educational' },
       { label: 'Level', value: 'System / kernel-adjacent' },
     ],
-    links: { github: 'https://github.com/ali-haider/cpp-keylogger-research', demo: null },
+    links: { github: null, demo: null },
+  },
+
+  {
+    id: 'grc-risk-register',
+    title: 'GRC Risk Register',
+    category: 'Cloud',
+    description:
+      'Flask-based Governance, Risk and Compliance application for managing, assessing, and tracking organizational security risks.',
+    tech: ['GRC', 'Flask', 'Python', 'Risk Management'],
+    metrics: [
+      { label: 'Type', value: 'Web Application' },
+      { label: 'Focus', value: 'Risk Management' },
+    ],
+    links: {
+      github: 'https://github.com/parrot315/GRC-Risk-Register',
+      demo: null,
+    },
   },
 ]
+
+export default projects
